@@ -139,7 +139,7 @@ oldest = ["oldest", "dev"]
 
 [tool.pixi.tasks]
 test = { depends-on = ["test-unit", "test-docs", "test-ipynb"] }
-test-unit = 'python -c "import sys, micromagnetictests; sys.exit(micromagnetictests.test())"'
-test-coverage = "pytest -v --cov micromagnetictests --cov-report xml"
-test-docs = "pytest -v --doctest-modules --ignore micromagnetictests/tests micromagnetictests"
+test-unit = { cmd = 'python -c "import sys, micromagnetictests; sys.exit(micromagnetictests.test())"', env = { MPLBACKEND = "Agg" } }
+test-coverage = { cmd = "pytest -v --cov micromagnetictests --cov-report xml", env = { MPLBACKEND = "Agg" } }
+test-docs = { cmd = "pytest -v --doctest-modules --ignore micromagnetictests/tests micromagnetictests", env = { MPLBACKEND = "Agg" } }
 test-ipynb = "pytest -v --nbval --nbval-sanitize-with nbval.cfg docs"
