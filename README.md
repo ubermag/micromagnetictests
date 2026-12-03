@@ -12,11 +12,11 @@
 | Description | Badge |
 | --- | --- |
 | Tests | [![tests](https://github.com/ubermag/micromagnetictests/actions/workflows/test.yml/badge.svg)](https://github.com/ubermag/micromagnetictests/actions/workflows/test.yml) |
-| Linting | [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/ubermag/micromagnetictests/master.svg)](https://results.pre-commit.ci/latest/github/ubermag/micromagnetictests/master) |
+| Linting | [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/ubermag/micromagnetictests/main.svg)](https://results.pre-commit.ci/latest/github/ubermag/micromagnetictests/main) |
 |         | [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black) |
 | Releases | [![PyPI version](https://badge.fury.io/py/micromagnetictests.svg)](https://badge.fury.io/py/micromagnetictests) |
 |          | [![Anaconda-Server Badge](https://anaconda.org/conda-forge/micromagnetictests/badges/version.svg)](https://anaconda.org/conda-forge/micromagnetictests) |
-| Coverage | [![codecov](https://codecov.io/gh/ubermag/micromagnetictests/branch/master/graph/badge.svg?token=hcK4fofmrL)](https://codecov.io/gh/ubermag/micromagnetictests) |
+| Coverage | [![codecov](https://codecov.io/gh/ubermag/micromagnetictests/branch/main/graph/badge.svg?token=hcK4fofmrL)](https://codecov.io/gh/ubermag/micromagnetictests) |
 | Documentation | [![Documentation](https://img.shields.io/badge/Docs-ubermag.github.io-blue)](https://ubermag.github.io/documentation/micromagnetictests.html) |
 | YouTube | [![YouTube](https://img.shields.io/badge/YouTube-ubermag-blue)](https://www.youtube.com/channel/UC7MSqVQSMFV42R1jAYmKGLg) |
 | Binder | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ubermag/micromagnetictests/latest?urlpath=lab/tree/docs) |
@@ -32,7 +32,7 @@
 - A collection of computational magnetism tests for testing different calculators
 
 
-It is available on Windows, MacOS, and Linux. It requires Python 3.8+.
+It is available on Windows, MacOS, and Linux. It requires Python 3.11+.
 
 ## Documentation
 
